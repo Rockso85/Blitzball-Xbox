@@ -19,7 +19,6 @@ The latest release has one zip with everything you install:
 | --- | --- |
 | `Blitzball.msix` | the app |
 | `Microsoft.UI.Xaml.2.8.appx` | the framework package that holds the WebView2 control |
-| `INSTALL.txt` | the same steps as below |
 
 ## Install
 
@@ -41,6 +40,10 @@ SDK, which provides `WinAppDeployCmd.exe`. A retail console cannot install this.
 
 If the site cannot be reached, the window says so and offers **Try again**. The host log is
 `LocalState\blitzball-uwp.log` inside the package, readable through Device Portal.
+
+## Support
+
+If this saved you some time, you can buy me a coffee: **[ko-fi.com/drrockso85](https://ko-fi.com/drrockso85)**
 
 ## Notes
 
