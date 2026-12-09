@@ -1,0 +1,45 @@
+Blitzball on Xbox - install
+===========================
+
+You need:
+  - an Xbox in Developer Mode, with Device Portal turned on (Dev Home)
+  - a Windows PC with the Windows SDK, which provides WinAppDeployCmd.exe
+  - the console's IP address and its Dev Home PIN (Dev Home -> Show Visual Studio Pin)
+
+The PIN is needed the first time only. After pairing, later installs and updates need only -ip.
+
+
+1. Install the framework package once per console
+-----------------------------------------------
+
+    WinAppDeployCmd.exe install -file Microsoft.UI.Xaml.2.8.appx -ip <console-ip> -pin <pin>
+
+This holds the WebView2 control the app draws the game in. Without it the app installs
+and then shows nothing but a blank window.
+
+
+2. Install the app
+------------------
+
+    WinAppDeployCmd.exe install -file Blitzball.msix -ip <console-ip> -pin <pin>
+
+To update, run the same command with a newer Blitzball.msix.
+
+
+3. Start it
+-----------
+
+On the dashboard, open "Blitzball Remake".
+
+The app loads the game from https://blitzballremake.com/, so the console needs a network
+connection. Match saves and the web cache stay in the app's LocalState folder.
+
+If it does not load, the window says why and offers Try again. The host log is
+LocalState\blitzball-uwp.log inside the package; Device Portal can read it.
+
+
+Controls
+--------
+
+The console controller plays the game. The app passes the pad to the page as a standard
+gamepad, so the game's own menus and bindings apply.
