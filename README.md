@@ -43,7 +43,7 @@ If the site cannot be reached, the window says so and offers **Try again**. The 
 
 ## Support
 
-If this saved you some time, you can buy me a coffee: **[ko-fi.com/drrockso85](https://ko-fi.com/drrockso85)**
+Help support my projects: **[ko-fi.com/drrockso85](https://ko-fi.com/drrockso85)**
 
 ## Notes
 
