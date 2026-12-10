@@ -41,6 +41,37 @@ SDK, which provides `WinAppDeployCmd.exe`. A retail console cannot install this.
 If the site cannot be reached, the window says so and offers **Try again**. The host log is
 `LocalState\blitzball-uwp.log` inside the package, readable through Device Portal.
 
+## Controls
+
+The Xbox controller is the only input. There is no mouse pointer.
+
+**In a match** (the game's own Settings → Controls page)
+
+| Action | Button |
+| --- | --- |
+| Swim | Left stick or D-pad |
+| Action menu (pass, shoot or dribble) | **X** |
+| Choose | **A** |
+| Formation (changes team shape and pauses play) | **Y** |
+| Pause | **Menu** (the Start button) |
+| Send feedback | **View** |
+
+**In menus**
+
+| Action | Button |
+| --- | --- |
+| Move | Left stick or D-pad |
+| Select | **A** |
+| Back | **B** |
+| Previous or next device tab | **LB** / **RB** |
+
+**App**
+
+- B is a normal game button. It goes back in the game and no longer closes the app.
+- To close the app, press the Xbox button and choose **Quit**.
+- The Settings → Controls page has Keyboard, Mouse and Controller tabs. On the console only
+  the Controller tab applies.
+
 ## Support
 
 Help support my projects: **[ko-fi.com/drrockso85](https://ko-fi.com/drrockso85)**

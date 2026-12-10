@@ -41,5 +41,27 @@ LocalState\blitzball-uwp.log inside the package; Device Portal can read it.
 Controls
 --------
 
-The console controller plays the game. The app passes the pad to the page as a standard
-gamepad, so the game's own menus and bindings apply.
+The console controller is the only input. There is no mouse pointer.
+
+In a match (the game's Settings -> Controls page):
+
+    Swim                       left stick or D-pad
+    Action menu                X      (pass, shoot or dribble)
+    Choose                     A
+    Formation                  Y      (changes team shape, pauses play)
+    Pause                      Menu   (the Start button)
+    Send feedback              View
+
+In menus:
+
+    Move                       left stick or D-pad
+    Select                     A
+    Back                       B
+    Previous/next device tab   LB / RB
+
+App:
+
+    B is a normal game button. It no longer closes the app.
+    To close the app, press the Xbox button and choose Quit.
+    The Settings -> Controls page has Keyboard, Mouse and Controller tabs;
+    on the console only the Controller tab applies.
